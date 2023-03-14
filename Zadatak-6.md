@@ -2,6 +2,6 @@
 
 ###Tablica
 
-Identifikator | Kontinuirano praćenje
+|Identifikator | Kontinuirano praćenje|
              -|-
-Zahtjev       | Sustav će omogućiti ispis rezultata kontinuiranog praćenja       
+|Zahtjev       | Sustav će omogućiti ispis rezultata kontinuiranog praćenja|       
